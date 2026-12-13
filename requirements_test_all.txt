@@ -451,7 +451,7 @@ arcam-fmj==1.5.2
 # homeassistant.components.ssdp
 # homeassistant.components.upnp
 # homeassistant.components.yeelight
-async-upnp-client==0.40.0
+async-upnp-client==0.47.1
 
 # homeassistant.components.arve
 asyncarve==0.1.1
